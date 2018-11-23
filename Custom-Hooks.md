@@ -108,3 +108,21 @@ Allows for disabling of emojis on the site.
 ```php
 <?php add_filter( 'benenson_disable_emoji' '__return_true' ); ?>
 ```
+
+### benenson_menu_link_attributes_ids
+Provides a list of menu IDs have classes applied to within menu item links.
+
+##### Arguments
+* *`array`* __`$menu_ids`__ List of menu_ids that should have class applied to.
+
+##### Example
+```php
+<?php
+add_filter( 'benenson_menu_link_attributes_ids' function( $menu_ids ) {
+	return [
+		'my-menu-id',
+		'category-menu',
+        ];
+} );
+?>
+```
