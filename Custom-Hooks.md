@@ -79,7 +79,7 @@ add_filter( 'benenson_add_async_handlers', function( $handlers ) {
 ### benenson_option_{$name}
 Allows for filtering of a Benenson theme option.
 
-*[See list of available theme options](#available-theme-option-keys)*
+*[See list of available theme options](https://github.com/bigbitecreative/benenson/wiki/Theme-Options)*
 ##### Arguments
 * *`mixed`* __$option__  Value of the given option.
 * *`mixed`* __$default__ Default value of the given option.
