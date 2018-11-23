@@ -1,0 +1,109 @@
+## Custom Hooks
+### benenson_after_body_open_tag
+This hook is called straight after the opening `<body>` within Benenson's `header.php` file.
+
+##### Example
+```php
+<?php
+add_action( 'benenson_after_body_open_tag', function() {
+	// ...
+} );
+?>
+```
+
+### benenson_mobile_nav_attrs
+Filters the HTML attributes applied to a menu item's anchor element.
+
+##### Arguments
+* *`array`* __`$attrs`__ Array of attributes to be added to the navigation `<a>` tag.
+* *`WP_Post`* __`$item`__ Menu item data object.
+* *`stdClass`* __`$args`__ An object of `wp_nav_menu()` arguments.
+* *`integer`* __`$depth`__ Depth of menu item. Used for padding.
+
+##### Example
+```php
+<?php
+add_filter( 'benenson_mobile_nav_attrs' function( $attrs, $item, $args, $depth ) {
+	// ...
+} );
+?>
+```
+
+### benenson_kses_allowed_html
+Sets which elements and attributes are allowed by [wp_kses_post](https://codex.wordpress.org/Function_Reference/wp_kses_post).
+
+##### Arguments
+* *`array`* __`$allowed`__ Array of allowed html and attributes.
+
+##### Example
+```php
+<?php
+add_filter( 'benenson_kses_allowed_html' function( $allowed ) {
+	$allowed['section']['aria-label'] = true;
+	$allowed['section']['role']       = true;
+	
+	return $allowed;
+} );
+?>
+```
+
+### benenson_add_a11y_to_tables
+Sets whether accessibility `role` attributes should be added to tables within post content.
+
+##### Arguments
+* *`boolean`* __`$apply`__ Whether attributes should be added.
+
+##### Example
+```php
+<?php add_filter( 'benenson_add_a11y_to_tables' '__return_true' ); ?>
+```
+
+### benenson_add_async_handlers
+Adds async to scripts with one of the provided script handle names as defined by their wp_enqueue/register_script handler.
+
+##### Arguments
+* *array* __$handlers__ List of handlers to add `async` to.
+
+##### Example
+```php
+<?php
+add_filter( 'benenson_add_async_handlers', function( $handlers ) {
+	$handlers[] = 'my-async-script';
+	
+	return $handlers;
+} );
+?>
+```
+
+### benenson_option_{$name}
+Allows for filtering of a Benenson theme option.
+
+*[See list of available theme options](#available-theme-option-keys)*
+##### Arguments
+* *`mixed`* __$option__  Value of the given option.
+* *`mixed`* __$default__ Default value of the given option.
+* *`string`* __$name__ Name of the given option.
+
+##### Example
+```php
+<?php
+add_filter( 'benenson_option__logo', function( $option ) {
+	if ( empty( $option ) ) {
+		return 'my-logo.png';
+	}
+	
+	return $option;
+} );
+?>
+```
+
+### benenson_disable_emoji
+Allows for disabling of emojis on the site.
+
+##### Arguments
+* *`boolean`* __`$disable`__ Whether to disable emojis.
+
+##### Example
+```php
+<?php add_filter( 'benenson_disable_emoji' '__return_true' ); ?>
+```
