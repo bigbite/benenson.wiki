@@ -1,4 +1,4 @@
-## Custom Hooks
+## Actions
 ### benenson_after_body_open_tag
 This hook is called straight after the opening `<body>` within Benenson's `header.php` file.
 
@@ -11,6 +11,7 @@ add_action( 'benenson_after_body_open_tag', function() {
 ?>
 ```
 
+## Filters
 ### benenson_mobile_nav_attrs
 Filters the HTML attributes applied to a menu item's anchor element.
 
