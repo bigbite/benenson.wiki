@@ -126,3 +126,14 @@ add_filter( 'benenson_menu_link_attributes_ids' function( $menu_ids ) {
 } );
 ?>
 ```
+
+### benenson_polyfill_js
+Sets whether JavaScript polyfills should be included and applied.
+
+##### Arguments
+* *`boolean`* __`$apply`__ Whether polyfills should be applied.
+
+##### Example
+```php
+<?php add_filter( 'benenson_polyfill_js' '__return_true' ); ?>
+```
