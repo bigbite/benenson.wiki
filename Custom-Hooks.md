@@ -138,6 +138,28 @@ Sets whether JavaScript polyfills should be included and applied.
 <?php add_filter( 'benenson_polyfill_js' '__return_true' ); ?>
 ```
 
+### benenson_bugsnag_development_domains
+Provides a list of domains that are part of the development stage.
+
+##### Arguments
+* *`array`* __`$domains`__ List of domains or tlds that are part of the development stage.
+
+##### Example
+```php
+<?php add_filter( 'benenson_bugsnag_development_domains' [ 'my-website.site' ] ); ?>
+```
+
+### benenson_bugsnag_staging_domains
+Provides a list of domains that are part of the staging stage.
+
+##### Arguments
+* *`array`* __`$domains`__ List of domains or tlds that are part of the staging stage.
+
+##### Example
+```php
+<?php add_filter( 'benenson_bugsnag_staging_domains' [ 'staging.my-site.com' ] ); ?>
+```
+
 ### benenson_disable_rest_api
 Sets whether to disable the REST API for users that are **not** logged in.
 
