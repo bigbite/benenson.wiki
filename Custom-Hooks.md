@@ -137,3 +137,25 @@ Sets whether JavaScript polyfills should be included and applied.
 ```php
 <?php add_filter( 'benenson_polyfill_js' '__return_true' ); ?>
 ```
+
+### benenson_disable_rest_api
+Sets whether to disable the REST API for users that are **not** logged in.
+
+##### Arguments
+* *`boolean`* __`$disabled`__ Whether to disable the REST API.
+
+##### Example
+```php
+<?php add_filter( 'benenson_disable_rest_api' '__return_true' ); ?>
+```
+
+### benenson_disable_rest_api_json_error
+Sets whether the disabled REST API should respond with a JSON error. If set to false, a 300 redirection will occur.
+
+##### Arguments
+* *`boolean`* __`$show_error`__ Whether to display a JSON error.
+
+##### Example
+```php
+<?php add_filter( 'benenson_disable_rest_api_json_error' '__return_true' ); ?>
+```
