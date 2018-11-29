@@ -139,7 +139,7 @@ Sets whether JavaScript polyfills should be included and applied.
 ```
 
 ### benenson_bugsnag_development_domains
-Provides a list of domains that are part of the development stage.
+Provides a list of domains that are part of the development stage. If BugSnag is enabled when an error occurs on a matching domain, stage will be set to `development`.
 
 ##### Arguments
 * *`array`* __`$domains`__ List of domains or tlds that are part of the development stage.
@@ -150,7 +150,7 @@ Provides a list of domains that are part of the development stage.
 ```
 
 ### benenson_bugsnag_staging_domains
-Provides a list of domains that are part of the staging stage.
+Provides a list of domains that are part of the staging stage. If BugSnag is enabled when an error occurs on a matching domain, stage will be set to `staging`.
 
 ##### Arguments
 * *`array`* __`$domains`__ List of domains or tlds that are part of the staging stage.
