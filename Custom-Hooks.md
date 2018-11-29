@@ -12,6 +12,19 @@ add_action( 'benenson_after_body_open_tag', function() {
 ```
 
 ## Filters
+* [benenson_mobile_nav_attrs](#benenson_mobile_nav_attrs)
+* [benenson_kses_allowed_html](#benenson_kses_allowed_html)
+* [benenson_add_a11y_to_tables](#benenson_add_a11y_to_tables)
+* [benenson_add_async_handlers](#benenson_add_async_handlers)
+* [benenson_option_{$name}](#benenson_option_name)
+* [benenson_disable_emoji](#benenson_disable_emoji)
+* [benenson_menu_link_attributes_ids](#benenson_menu_link_attributes_ids)
+* [benenson_polyfill_js](#benenson_polyfill_js)
+* [benenson_bugsnag_development_domains](#benenson_bugsnag_development_domains)
+* [benenson_bugsnag_staging_domains](#benenson_bugsnag_staging_domains)
+* [benenson_disable_rest_api](#benenson_disable_rest_api)
+* [benenson_disable_rest_api_json_error](#benenson_disable_rest_api_json_error)
+
 ### benenson_mobile_nav_attrs
 Filters the HTML attributes applied to a menu item's anchor element.
 
