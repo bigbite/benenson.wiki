@@ -18,7 +18,7 @@ Benenson bundles the following third-party resources:
 1. Run `yarn install` to install Node.js dependencies
 2. Run build...
    1. `gulp watch` to start all watch tasks or 
-   2. `gulp --production` to build all production assets.
+   2. `gulp build --production` to build all production assets.
 3. Customize the theme.
 
 ## PHP
