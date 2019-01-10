@@ -24,6 +24,7 @@ add_action( 'benenson_after_body_open_tag', function() {
 * [benenson_bugsnag_staging_domains](#benenson_bugsnag_staging_domains)
 * [benenson_disable_rest_api](#benenson_disable_rest_api)
 * [benenson_disable_rest_api_json_error](#benenson_disable_rest_api_json_error)
+* [benenson_display_author](#benenson_display_author)
 
 ### benenson_mobile_nav_attrs
 Filters the HTML attributes applied to a menu item's anchor element.
@@ -193,4 +194,15 @@ Sets whether the disabled REST API should respond with a JSON error. If set to f
 ##### Example
 ```php
 <?php add_filter( 'benenson_disable_rest_api_json_error' '__return_true' ); ?>
+```
+
+### benenson_display_author
+Enables/disables author information visibility in `single.php`.  
+
+##### Arguments
+* *`boolean`* __`$show_author`__ Whether to display the author name. Default `false`.
+
+##### Example
+```php
+<?php add_filter( 'benenson_display_author', '__return_true' ); ?>
 ```
